@@ -408,18 +408,6 @@
         </aside>
       </div>
 
-      <section class="card asturias-teaser" aria-labelledby="h-ast-teaser">
-        <div class="teaser-photos" aria-hidden="true">
-          ${["ast-lago-ercina", "ast-cudillero", "ast-naranco"].map((s) => `<img src="assets/img/slides/${s}-800.webp" width="800" height="350" alt="" loading="lazy" decoding="async">`).join("")}
-        </div>
-        <div class="teaser-body">
-          <p class="role-label">Natural Paradise</p>
-          <h2 class="card-title" id="h-ast-teaser">Discover Asturias</h2>
-          <p>Mountains that drop to the sea, UNESCO World Heritage monuments, fishing villages and the cider culture: Gijón is the perfect base to explore Asturias before or after the colloquium.</p>
-          <a class="btn btn-primary" href="#/asturias">${icon("globe")}Discover Asturias</a>
-        </div>
-      </section>
-
       <section class="card" aria-labelledby="h-history">
         <h2 class="card-title" id="h-history">A colloquium with history</h2>
         <p class="prose">A founding colloquium on the mechanical fatigue of metals was held in Brno in 1968. It was followed by the numbered series: twelve colloquia held every two years from 1972 until 1994 (XII, Miskolc, Hungary). After a twelve-year break the series restarted in 2006 and opened to participants from every country interested in the fatigue of metallic materials. In 2027 it returns to Gijón, eleven years after ICMFM XVIII.</p>

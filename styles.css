@@ -501,13 +501,6 @@ tbody th { white-space: nowrap; color: var(--brand-800); }
 }
 
 /* ============ Discover Asturias ============ */
-.asturias-teaser { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); padding: 0; overflow: hidden; }
-.teaser-photos { display: grid; grid-template-columns: 2fr 1fr; grid-template-rows: 1fr 1fr; gap: 3px; min-height: 260px; background: var(--brand-900); }
-.teaser-photos img { width: 100%; height: 100%; object-fit: cover; }
-.teaser-photos img:first-child { grid-row: 1 / 3; }
-.teaser-body { padding: clamp(20px, 3vw, 32px); display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
-.teaser-body .card-title { font-size: 1.7rem; margin: 2px 0 .4em; }
-@media (max-width: 760px) { .asturias-teaser { grid-template-columns: 1fr; } .teaser-photos { min-height: 200px; } }
 .hero-kicker { margin: 0 0 2px; font-size: .95rem; font-weight: 600; color: #ffd28a; }
 .hero-title { margin: 0; font: 600 clamp(1.4rem, 3.2vw, 2.1rem)/1.2 var(--serif); text-shadow: 0 2px 10px rgba(0, 0, 0, .4); }
 .ast-facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin: 18px 0 0; padding: 16px 0 0; border-top: 1px solid var(--border); }
