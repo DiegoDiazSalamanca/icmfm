@@ -10,10 +10,12 @@
     end: "2027-09-10T19:00:00+02:00",
     email: "secretary@icmfm22.org",
     cif: "Q3318001I",
-    venue: "Universidad Laboral de Gijón",
+    venue: "Hotel Abba Playa Gijón",
+    venueAddress: "Paseo del Doctor Fleming 37, 33203 Gijón",
+    venueWeb: "https://www.abbahoteles.com/en/abba-playa-gijon-hotel/hotel",
     address: ["ICMFM XXII Secretariat", "Department of Construction and Manufacturing Engineering", "Polytechnic School of Engineering of Gijón, University of Oviedo", "Campus de Viesques, 33203 Gijón, Asturias, Spain"],
-    mapEmbed: "https://www.openstreetmap.org/export/embed.html?bbox=-5.6400%2C43.5150%2C-5.5900%2C43.5330&layer=mapnik&marker=43.5244%2C-5.6157",
-    mapLink: "https://www.openstreetmap.org/?mlat=43.5244&mlon=-5.6157#map=15/43.5244/-5.6157",
+    mapEmbed: "https://www.openstreetmap.org/export/embed.html?bbox=-5.6620%2C43.5340%2C-5.6250%2C43.5480&layer=mapnik&marker=43.5408%2C-5.6434",
+    mapLink: "https://www.openstreetmap.org/?mlat=43.5408&mlon=-5.6434#map=16/43.5408/-5.6434",
   };
 
   const PHOTOS = {
@@ -33,13 +35,19 @@
 
   /* Carousel photos (Wikimedia Commons, cropped to 16:7). Files: assets/img/slides/<slug>-1600.webp and -800.webp */
   const SLIDES = {
+    "cimadevilla-aerea": { caption: "Cimadevilla and the Santa Catalina headland", alt: "Elevated view of the old quarter of Cimadevilla, its church and the Santa Catalina headland surrounded by blue sea", artist: "Torres05", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/", page: "https://commons.wikimedia.org/wiki/File:Vista_elevada_de_Cimadevilla_y_el_Cerro_de_Santa_Catalina,_Gij%C3%B3n.jpg" },
+    "san-pedro-playa": { caption: "San Lorenzo beach and the church of San Pedro", alt: "Golden sand of San Lorenzo beach at low tide, with the church of San Pedro and Cimadevilla in the background", artist: "mandoft", license: "CC BY-SA 2.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/", page: "https://commons.wikimedia.org/wiki/File:Gij%C3%B3n,_Principado_de_Asturias_(40965192404).jpg" },
+    "muro-noche": { caption: "The San Lorenzo promenade at dusk", alt: "The lit seafront promenade of San Lorenzo curving towards Cimadevilla under a deep blue evening sky", artist: "David Álvarez López", license: "CC BY 2.0", licenseUrl: "https://creativecommons.org/licenses/by/2.0/", page: "https://commons.wikimedia.org/wiki/File:Paseo_del_muro._Playa_de_San_Lorenzo_(21731075830).jpg" },
+    "costa-regatas": { caption: "The Cantabrian Sea from Cimadevilla", alt: "Calm blue sea beside the Real Club Astur de Regatas building on the rocks of Cimadevilla, with ships on the horizon", artist: "mandoft", license: "CC BY-SA 2.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/", page: "https://commons.wikimedia.org/wiki/File:Gij%C3%B3n,_Principado_de_Asturias_(27806398058).jpg" },
+    "santa-catalina-bahia": { caption: "The bay of San Lorenzo from Santa Catalina", alt: "Grass paths on the Santa Catalina headland looking across the bay to San Lorenzo beach and the city", artist: "Enric", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/", page: "https://commons.wikimedia.org/wiki/File:095_Cam%C3%ADn_de_la_Fontica,_Cerro_de_Santa_Catalina_(Cimavilla,_Gij%C3%B3n),_al_fons_la_platja_de_San_Lorenzo.jpg" },
+    "atardecer-san-lorenzo": { caption: "Sunset over San Lorenzo beach", alt: "The sun setting behind the seafront buildings of San Lorenzo, reflected on the wet sand", artist: "David Álvarez López", license: "CC BY 2.0", licenseUrl: "https://creativecommons.org/licenses/by/2.0/", page: "https://commons.wikimedia.org/wiki/File:Gij%C3%B3n_sunset_2018_-_30420345968.jpg" },
     "cimadevilla": { caption: "Cimadevilla and the old harbour", alt: "The fishermen's quarter of Cimadevilla rising above the old harbour of Gijón", artist: "FDV", license: "CC BY-SA 3.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/", page: "https://commons.wikimedia.org/wiki/File:Cimadevilla-261213.jpg" },
     "laboral-patio": { caption: "Courtyard of the Universidad Laboral", alt: "The great courtyard of the Universidad Laboral with its church and tall tower under a bright sky", artist: "Torres05", license: "CC0", licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/", page: "https://commons.wikimedia.org/wiki/File:Patio_de_la_Universidad_Laboral_de_Gij%C3%B3n_desde_la_biblioteca.jpg" },
     "san-lorenzo": { caption: "San Lorenzo beach", alt: "Waves on the long sandy beach of San Lorenzo, with the seafront promenade and city buildings", artist: "Mentxuwiki", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/", page: "https://commons.wikimedia.org/wiki/File:Playa_de_San_Lorenzo_en_Gij%C3%B3n_2.jpg" },
     "elogio": { caption: "Elogio del Horizonte, by Eduardo Chillida", alt: "Chillida's concrete sculpture Elogio del Horizonte on top of the Santa Catalina headland", artist: "David Álvarez López", license: "CC BY 2.0", licenseUrl: "https://creativecommons.org/licenses/by/2.0/", page: "https://commons.wikimedia.org/wiki/File:Elogio_del_Horizonte._Gij%C3%B3n_(2).jpg" },
     "laboral-noche": { caption: "Universidad Laboral at dusk", alt: "Illuminated arcades and the tower of the Universidad Laboral seen from its gardens at dusk", artist: "Victorcamblorprieto", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/", page: "https://commons.wikimedia.org/wiki/File:Universidad_Laboral_de_Gij%C3%B3n_desde_los_jardines.jpg" },
     "puerto": { caption: "The marina at sunset", alt: "Sailing boats moored in Gijón marina, reflected in calm water at sunset", artist: "David Álvarez López", license: "CC BY 2.0", licenseUrl: "https://creativecommons.org/licenses/by/2.0/", page: "https://commons.wikimedia.org/wiki/File:Puerto_deportivo._Gij%C3%B3n.jpg" },
-    "laboral-torre": { caption: "Universidad Laboral, the colloquium venue", alt: "The monumental sandstone complex of the Universidad Laboral with its central tower", artist: "David Álvarez López", license: "CC BY 2.0", licenseUrl: "https://creativecommons.org/licenses/by/2.0/", page: "https://commons.wikimedia.org/wiki/File:Universidad_Laboral._Gij%C3%B3n.jpg" },
+    "laboral-torre": { caption: "Universidad Laboral", alt: "The monumental sandstone complex of the Universidad Laboral with its central tower", artist: "David Álvarez López", license: "CC BY 2.0", licenseUrl: "https://creativecommons.org/licenses/by/2.0/", page: "https://commons.wikimedia.org/wiki/File:Universidad_Laboral._Gij%C3%B3n.jpg" },
     "laboral-fachada": { caption: "Main façade of the Universidad Laboral", alt: "Columned façade of the Universidad Laboral crowned by a sculpted coat of arms", artist: "Superchilum", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/", page: "https://commons.wikimedia.org/wiki/File:Universidad_Laboral_de_Gij%C3%B3n_07.jpg" },
     "laboral-vista": { caption: "The Universidad Laboral and the Asturian hills", alt: "Distant view of the Universidad Laboral and its tower against green hills", artist: "David Álvarez López", license: "CC BY 2.0", licenseUrl: "https://creativecommons.org/licenses/by/2.0/", page: "https://commons.wikimedia.org/wiki/File:Panoramica-universidad-laboral.jpg" },
   };
@@ -78,16 +86,50 @@
   ];
 
   const HISTORY = [
-    ["Origins", "1968", "First colloquium, Brno"], ["I–XII", "1972–1994", "Biennial, from Brno to Miskolc (Hungary)"],
-    ["XIII", "2006", "Ternopil, Ukraine"], ["XIV", "2008", "Varna, Bulgaria"], ["XV", "2010", "Opole, Poland"],
-    ["XVI", "2012", "Brno, Czech Republic"], ["XVII", "2014", "Verbania, Italy"], ["XVIII", "2016", "Gijón, Spain"],
-    ["XIX", "2018", "Porto, Portugal"], ["XX", "2021", "Wrocław, Poland (online)"], ["XXI", "2023", "Brno, Czech Republic"],
-    ["XXII", "2027", "Gijón, Spain", true],
+    { ed: "Origins", year: "1968", place: "First colloquium, Brno" },
+    { ed: "I–XII", year: "1972–1994", place: "Biennial, from Brno to Miskolc (Hungary)", gapAfter: "12-year break (1994–2006)" },
+    { ed: "XIII", year: "2006", place: "Ternopil, Ukraine" },
+    { ed: "XIV", year: "2008", place: "Varna, Bulgaria" },
+    { ed: "XV", year: "2010", place: "Opole, Poland" },
+    { ed: "XVI", year: "2012", place: "Brno, Czech Republic" },
+    { ed: "XVII", year: "2014", place: "Verbania, Italy" },
+    { ed: "XVIII", year: "2016", place: "Gijón, Spain", tag: "Previous Gijón edition" },
+    { ed: "XIX", year: "2018", place: "Porto, Portugal" },
+    { ed: "XX", year: "2021", place: "Wrocław, Poland (online)" },
+    { ed: "XXI", year: "2023", place: "Brno, Czech Republic" },
+    { ed: "XXII", year: "2027", place: "Gijón, Spain", current: true, tag: "This edition" },
+  ];
+
+  const GIJON_HIGHLIGHTS = [
+    {
+      slug: "atardecer-san-lorenzo",
+      kicker: "The venue",
+      title: "Hotel Abba Playa, on San Lorenzo beach",
+      text: "The colloquium takes place at the Hotel Abba Playa Gijón, at the eastern end of San Lorenzo beach and next to Isabel la Católica park. The seafront promenade leads from the hotel to the old town in about 20 minutes on foot.",
+    },
+    {
+      slug: "cimadevilla-aerea",
+      kicker: "Old town and coast",
+      title: "Cimadevilla and the Santa Catalina headland",
+      text: "The old fishermen's quarter sits on a small peninsula between the beach and the harbour. At the top of the headland stands Eduardo Chillida's sculpture Elogio del Horizonte, with wide views of the coast. The Roman baths of Campo Valdés are at its foot.",
+    },
+    {
+      slug: "laboral-fachada",
+      kicker: "Architecture",
+      title: "Universidad Laboral and the Botanical Garden",
+      text: "Built between 1948 and 1956, the Universidad Laboral is one of the largest buildings in Spain and today houses the city's arts centre and university facilities. The Atlantic Botanical Garden lies right next to it.",
+    },
+    {
+      slug: "puerto",
+      kicker: "Gastronomy & culture",
+      title: "Asturian Cider Culture & Cantabrian Cuisine",
+      text: "From traditional sidrerías celebrating Asturian cider culture (UNESCO Intangible Cultural Heritage) to fresh Cantabrian seafood, fabada and artisan cheeses, Gijón offers a memorable culinary setting for the welcome reception and conference dinner.",
+    },
   ];
 
   const HOTELS = [
+    ["Hotel Abba Playa Gijón", "Colloquium venue · San Lorenzo beach"],
     ["Parador de Gijón Molino Viejo", "Isabel la Católica park"],
-    ["Hotel Abba Playa Gijón", "Near San Lorenzo beach"],
     ["Hotel Príncipe de Asturias", "San Lorenzo seafront"],
     ["Hotel Alcomar", "San Lorenzo seafront"],
     ["Hotel Asturias", "Plaza Mayor, old town"],
@@ -283,7 +325,7 @@
       return `
       <h1 class="visually-hidden" tabindex="-1">Welcome to ICMFM XXII</h1>
       <div class="hero">
-        ${carousel("car-home", "Photos of Gijón and the Universidad Laboral", ["cimadevilla", "laboral-patio", "san-lorenzo", "elogio", "laboral-noche", "puerto", "laboral-torre"], true)}
+        ${carousel("car-home", "Photos of the coast of Gijón", ["cimadevilla-aerea", "san-pedro-playa", "costa-regatas", "santa-catalina-bahia", "muro-noche", "elogio", "atardecer-san-lorenzo"], true)}
         <div class="hero-bar">
           <div>
             <p class="cd-label" id="cdLabel">The colloquium opens in</p>
@@ -303,7 +345,7 @@
             <div class="prose">
               <p>Fatigue damage is one of the most important types of damage affecting structural materials in industrial service, and it can end in sudden, unexpected fracture. Since metal alloys remain the materials of choice for the most heavily loaded components and structures, every aspect of fatigue keeps the attention of scientists, engineers and designers.</p>
               <p>The <strong>${esc(CONF.name)}</strong> encourages the exchange of knowledge and experience between the communities working on basic and applied research on the fatigue of metals, from microscopic, analytical, simulation and application points of view.</p>
-              <p>Eleven years after ICMFM XVIII, the colloquium returns to Gijón, on the Cantabrian coast of northern Spain, from <strong>${tRange("2027-09-08", "2027-09-10")}</strong>, at the monumental ${esc(CONF.venue)}.</p>
+              <p>Eleven years after ICMFM XVIII, the colloquium returns to Gijón, on the Cantabrian coast of northern Spain, from <strong>${tRange("2027-09-08", "2027-09-10")}</strong>, at the ${esc(CONF.venue)}, right on San Lorenzo beach.</p>
             </div>
           </section>
           <section aria-labelledby="h-topics">
@@ -334,36 +376,56 @@
             <p>The official language of the colloquium is English. All abstracts, papers, presentations and posters must be in English.</p>
           </section>
         </aside>
-      </div>`;
+      </div>
+
+      <section class="card" aria-labelledby="h-history">
+        <h2 class="card-title" id="h-history">A colloquium with history</h2>
+        <p class="prose">A founding colloquium on the mechanical fatigue of metals was held in Brno in 1968. It was followed by the numbered series: twelve colloquia held every two years from 1972 until 1994 (XII, Miskolc, Hungary). After a twelve-year break the series restarted in 2006 and opened to participants from every country interested in the fatigue of metallic materials. In 2027 it returns to Gijón, eleven years after ICMFM XVIII.</p>
+        <ol class="history-timeline">
+          ${HISTORY.map((item) => `
+          <li class="ht-item${item.current ? " is-current" : ""}${item.tag && !item.current ? " is-gijon" : ""}${item.gapAfter ? " has-gap" : ""}">
+            <span class="ht-dot" aria-hidden="true"></span>
+            <span class="ht-year">${esc(item.year)}</span>
+            <span class="ht-body">
+              <strong class="ht-ed">${esc(item.ed)}</strong>
+              <span class="ht-place">${esc(item.place)}</span>
+              ${item.tag ? `<span class="badge ${item.current ? "badge-current" : "badge-next"}">${esc(item.tag)}</span>` : ""}
+            </span>
+          </li>${item.gapAfter ? `<li class="ht-gap" aria-label="${esc(item.gapAfter)}"><span>${esc(item.gapAfter)}</span></li>` : ""}`).join("")}
+        </ol>
+      </section>
+
+      <section class="card support-card" aria-labelledby="h-support">
+        <div class="support-head">
+          <div>
+            <h2 class="card-title" id="h-support">Organised &amp; supported by</h2>
+            <p class="small muted">Hosted in Gijón by the University of Oviedo (Polytechnic School of Engineering of Gijón) in collaboration with international partner universities.</p>
+          </div>
+          <a class="btn btn-soft" href="${mailto(CONF.short + " – Institutional support & sponsorship")}">${icon("mail")}Institutional support &amp; sponsorship</a>
+        </div>
+        <div class="partner-strip" aria-label="Organising institutions">
+          <div class="partner-chip"><strong>University of Oviedo</strong><span>Polytechnic School of Engineering of Gijón</span></div>
+          <div class="partner-chip"><strong>Gijón · Asturias</strong><span>Host city · Hotel Abba Playa Gijón</span></div>
+        </div>
+      </section>`;
     } },
 
-    { id: "organization", label: "Organization", title: "Organization", tabs: true, render: () => `
-      ${pageHead("Organization")}
-      ${tabs("organization", "Organization sections", [
-        { id: "committees", label: "Committees", html: `
-          <div class="grid grid-2">
-            <div class="card">
-              <h2 class="card-title">Organizing Committee</h2>
-              <p class="role-label">Chairs</p>
-              ${people(CHAIRS, "one")}
-              <p class="role-label">International collaborators</p>
-              ${people(COLLABORATORS, "one")}
-            </div>
-            <div class="card">
-              <h2 class="card-title">Scientific Committee</h2>
-              ${notice("The International Scientific Committee will be announced soon.")}
-              <p>The committee brings together leading researchers on the fatigue of metals from Europe, the Americas and Asia, and is responsible for the peer review of abstracts and papers.</p>
-            </div>
-          </div>` },
-        { id: "history", label: "History of the colloquium", html: `
-          <div class="card">
-            <h2 class="card-title">A colloquium with history</h2>
-            <p class="prose">A founding colloquium on the mechanical fatigue of metals was held in Brno in 1968. It was followed by the numbered series: twelve colloquia held every two years from 1972 until 1994 (XII, Miskolc, Hungary). After a twelve-year break the series restarted in 2006 and opened to participants from every country interested in the fatigue of metallic materials. In 2027 it returns to Gijón, eleven years after ICMFM XVIII.</p>
-            <ul class="history">
-              ${HISTORY.map(([n, y, pl, cur]) => `<li${cur ? ' class="is-current"' : ""}><b>${n} · ${y}</b><span>${esc(pl)}${cur ? " · this edition" : ""}</span></li>`).join("")}
-            </ul>
-          </div>` },
-      ])}` },
+    { id: "organization", label: "Organisation", title: "Organisation", render: () => `
+      ${pageHead("Organisation")}
+      <div class="grid grid-2">
+        <div class="card">
+          <h2 class="card-title">Organising Committee</h2>
+          <p class="role-label">Chairs</p>
+          ${people(CHAIRS, "one")}
+          <p class="role-label">International collaborators</p>
+          ${people(COLLABORATORS, "one")}
+        </div>
+        <div class="card">
+          <h2 class="card-title">Scientific Committee</h2>
+          ${notice("The International Scientific Committee will be announced soon.")}
+          <p>The committee brings together leading researchers on the fatigue of metals from Europe, the Americas and Asia, and is responsible for the peer review of abstracts and papers.</p>
+        </div>
+      </div>` },
 
     { id: "dates", label: "Important dates", title: "Important dates", render: () => `
       ${pageHead("Important dates", "All deadlines close at 23:59 Madrid time (CET in winter, CEST in summer) on the date shown.")}
@@ -436,33 +498,68 @@
           </div>` },
       ])}` },
 
-    { id: "venue", label: "Venue", title: "Venue", tabs: true, render: () => `
-      ${pageHead("Venue")}
-      ${tabs("venue", "Venue sections", [
-        { id: "gijon", label: "Gijón and the venue", html: `
-          ${carousel("car-venue", "Photos of the Universidad Laboral and Gijón", ["laboral-torre", "laboral-fachada", "laboral-patio", "laboral-noche", "laboral-vista", "san-lorenzo", "elogio", "puerto", "cimadevilla"])}
+    { id: "venue", label: "Venue & Gijón", title: "Venue and Gijón", tabs: true, render: () => `
+      ${pageHead("Venue &amp; Gijón", "The colloquium takes place at the Hotel Abba Playa Gijón, on the seafront of San Lorenzo beach.")}
+      ${tabs("venue", "Venue and Gijón sections", [
+        { id: "gijon", label: "Gijón & the venue", html: `
+          ${carousel("car-venue", "Photos of the coast of Gijón", ["san-pedro-playa", "cimadevilla-aerea", "santa-catalina-bahia", "costa-regatas", "muro-noche", "atardecer-san-lorenzo", "elogio", "puerto", "laboral-torre"])}
           <div class="grid grid-2">
             <div class="card prose">
               <h2 class="card-title">Gijón, Asturias</h2>
-              <p>Gijón, a city of about 270,000 people, lies on the Cantabrian coast of northern Spain. The colloquium, organised by the Polytechnic School of Engineering of Gijón (University of Oviedo), takes place at the <strong>${esc(CONF.venue)}</strong>. Built in the mid-20th century, this monumental complex is today a hub of culture, research and education.</p>
-              <p>The city has three large sandy beaches and a marina in the centre, next to the historic fishermen's quarter of Cimadevilla, with its Roman baths. Almost a third of Asturias is protected natural space, with mountains rising above 2,500 m, a rugged coastline and picturesque fishing villages.</p>
+              <p>Gijón is a coastal city of about 270,000 people on the Cantabrian Sea, in northern Spain. The colloquium is organised by the Polytechnic School of Engineering of Gijón (University of Oviedo) and held at the <strong>${esc(CONF.venue)}</strong>, at the eastern end of San Lorenzo beach, beside Isabel la Católica park.</p>
+              <p>The city centre, the old quarter of Cimadevilla and the marina are all within walking distance along the seafront promenade. City buses (EMTUSA) cover the rest of the city.</p>
+              <dl class="city-facts">
+                <div><dt>September weather</dt><dd>Mild, around 19–22 °C</dd></div>
+                <div><dt>Venue to old town</dt><dd>About 20 min on foot</dd></div>
+                <div><dt>Nature</dt><dd>A third of Asturias is protected land</dd></div>
+              </dl>
             </div>
             <div class="card">
-              <h2 class="card-title">Location</h2>
+              <h2 class="card-title">Venue location</h2>
               <div class="map-box" id="mapBox">
                 <div>
                   <p>The interactive map is provided by OpenStreetMap and loads only when you ask for it.</p>
                   <button class="btn btn-soft" type="button" id="loadMap">${icon("pin")}Show interactive map</button>
                 </div>
               </div>
-              <p class="small muted" style="margin-top:10px">Universidad Laboral, Calle Luis Moya Blanco 261, 33203 Gijón · ${ext(CONF.mapLink, "Open in OpenStreetMap")}</p>
+              <p class="small muted" style="margin-top:10px">${esc(CONF.venue)}, ${esc(CONF.venueAddress)} · ${ext(CONF.mapLink, "Open in OpenStreetMap")} · ${ext(CONF.venueWeb, "Hotel website")}</p>
             </div>
-          </div>` },
+          </div>
+
+          <section class="section" aria-labelledby="h-discover">
+            <h2 class="section-title" id="h-discover">Discover Gijón</h2>
+            <div class="grid grid-2 city-grid">
+              ${GIJON_HIGHLIGHTS.map((item) => {
+                const s = SLIDES[item.slug];
+                return `
+              <article class="card city-card">
+                <figure class="city-photo">
+                  <img src="assets/img/slides/${item.slug}-800.webp" srcset="assets/img/slides/${item.slug}-800.webp 800w, assets/img/slides/${item.slug}-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 540px" width="800" height="350" alt="${esc(s.alt)}" loading="lazy" decoding="async">
+                </figure>
+                <div class="city-body">
+                  <p class="role-label">${esc(item.kicker)}</p>
+                  <h3 class="card-title">${esc(item.title)}</h3>
+                  <p>${esc(item.text)}</p>
+                </div>
+              </article>`;
+              }).join("")}
+            </div>
+          </section>
+
+          <section class="card section" aria-labelledby="h-asturias">
+            <h2 class="card-title" id="h-asturias">Stay a few more days in Asturias</h2>
+            <p class="prose">If you are travelling with company or can stay longer, Gijón is a good base for the rest of Asturias: the <strong>Picos de Europa National Park</strong> and the sanctuary of <strong>Covadonga</strong> (about 1 h 15 min by car), the Pre-Romanesque churches of <strong>Oviedo</strong>, a UNESCO World Heritage Site (30 min), and fishing villages such as Cudillero and Lastres along the coast.</p>
+            <div class="btn-row">
+              <a class="btn btn-primary" href="https://www.visitagijon.es/en/" target="_blank" rel="noopener">${icon("globe")}Visit Gijón (official tourism site)<span class="visually-hidden"> (opens in a new tab)</span></a>
+              <a class="btn btn-soft" href="https://www.turismoasturias.es/en/home" target="_blank" rel="noopener">${icon("globe")}Asturias Tourism<span class="visually-hidden"> (opens in a new tab)</span></a>
+              <a class="btn btn-soft" href="https://www.visitagijon.es/convention-bureau/" target="_blank" rel="noopener">${icon("pin")}Gijón Convention Bureau<span class="visually-hidden"> (opens in a new tab)</span></a>
+            </div>
+          </section>` },
         { id: "travel", label: "How to reach Gijón", html: `
           <div class="grid grid-2">
             <div class="card">${cardHead("plane", "By plane")}<p><strong>Asturias Airport (OVD)</strong> is about 40 km from Gijón, with daily flights to Madrid and Barcelona and connections to other Spanish and European cities; check current routes at ${ext("https://www.aena.es/en/asturias.html", "aena.es")}. ALSA buses link the airport with Gijón bus station in about 45 minutes.</p><p>Alternative airports: Santander (≈ 190 km), Bilbao (≈ 300 km), A Coruña (≈ 290 km) and Santiago de Compostela (≈ 330 km), all connected to Gijón by bus.</p></div>
             <div class="card">${cardHead("train", "By train")}<p>High-speed services connect Madrid with Gijón in about 4 h 30 min. Timetables and tickets at ${ext("https://www.renfe.com", "renfe.com")}.</p></div>
-            <div class="card">${cardHead("bus", "By bus")}<p>ALSA runs direct coaches to Gijón from Madrid, Bilbao, Santander, A Coruña, Santiago and many other cities: ${ext("https://www.alsa.com", "alsa.com")}.</p><p>Within Gijón, several EMTUSA city bus lines stop at the Universidad Laboral: ${ext("https://www.emtusagijon.es", "emtusagijon.es")}.</p></div>
+            <div class="card">${cardHead("bus", "By bus")}<p>ALSA runs direct coaches to Gijón from Madrid, Bilbao, Santander, A Coruña, Santiago and many other cities: ${ext("https://www.alsa.com", "alsa.com")}.</p><p>Within Gijón, EMTUSA city buses stop on the seafront next to the venue: ${ext("https://www.emtusagijon.es", "emtusagijon.es")}.</p></div>
             <div class="card">${cardHead("ship", "By ferry")}<p>From the UK, ferries sail from Portsmouth and Plymouth to Santander, about two hours by road from Gijón.</p></div>
           </div>` },
       ])}` },
@@ -473,7 +570,7 @@
         <ul class="hotels">
           ${HOTELS.map(([n, d]) => `<li><span><span class="p-name">${esc(n)}</span><span class="p-aff">${esc(d)}</span></span>${ext(`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(n + ", Gijón, Spain")}`, "View on map", ` ${esc(n)}`)}</li>`).join("")}
         </ul>
-        <p class="small muted" style="margin-top:16px">The list is for guidance only and is not an endorsement. More options: ${ext("https://www.gijon.info/en", "Gijón tourist office")}.</p>
+        <p class="small muted" style="margin-top:16px">The list is for guidance only and is not an endorsement. More options: ${ext("https://www.visitagijon.es/en/", "Visit Gijón")}.</p>
       </div>` },
 
     { id: "contact", label: "Contact", title: "Contact", render: () => `
@@ -518,7 +615,7 @@
         <p>The site is hosted on GitHub Pages (GitHub, Inc., USA), which processes visitors' IP addresses in its server logs for security purposes, under GitHub's privacy statement and the EU–US Data Privacy Framework. The interactive map (OpenStreetMap) and the hotel links (Google Maps) only contact those services if you click them.</p>
         <h2 class="h3">Image credits</h2>
         <ul>
-          <li>Header background, Universidad Laboral de Gijón: ${credit(PHOTOS.laboral)}, cropped and toned. ${ext(PHOTOS.laboral.license, "Licence CC BY 2.0")}</li>
+          <li>Header background, Cimadevilla and the Santa Catalina headland: ${ext(SLIDES["cimadevilla-aerea"].page, "Torres05", " (photo page)")}, cropped and toned. ${ext(SLIDES["cimadevilla-aerea"].licenseUrl, "Licence CC BY-SA 4.0")}</li>
           ${Object.values(SLIDES).map((p) => `<li>${esc(p.caption)}: ${ext(p.page, `${esc(p.artist)}`, " (photo page)")}, cropped. ${ext(p.licenseUrl, `Licence ${esc(p.license)}`)}</li>`).join("")}
           <li>Social preview image (og-card.jpg): derived from “Cimadevilla” by FDV, CC BY-SA 3.0; the derivative is likewise offered under ${ext(PHOTOS.cimadevilla.license, "CC BY-SA 3.0")}.</li>
           <li>Map data © OpenStreetMap contributors, ${ext("https://opendatacommons.org/licenses/odbl/", "ODbL")}.</li>
@@ -589,7 +686,7 @@
     const tick = () => {
       const now = Date.now();
       if (now >= end) { label.hidden = true; el.innerHTML = '<p class="cd-msg">Thank you for joining ICMFM XXII in Gijón.</p>'; clearInterval(countdownTimer); return; }
-      if (now >= start) { label.hidden = true; el.innerHTML = '<p class="cd-msg">Happening now at the Universidad Laboral.</p>'; return; }
+      if (now >= start) { label.hidden = true; el.innerHTML = '<p class="cd-msg">Happening now at the Hotel Abba Playa Gijón.</p>'; return; }
       let s = Math.floor((start - now) / 1000);
       const d = Math.floor(s / 86400); s %= 86400;
       const h = Math.floor(s / 3600); s %= 3600;
@@ -645,7 +742,7 @@
     const loadMap = $("#loadMap");
     if (loadMap) loadMap.addEventListener("click", () => {
       const box = $("#mapBox");
-      box.innerHTML = `<iframe title="Map showing the location of the Universidad Laboral de Gijón" src="${CONF.mapEmbed}" referrerpolicy="no-referrer"></iframe>`;
+      box.innerHTML = `<iframe title="Map showing the location of the Hotel Abba Playa Gijón" src="${CONF.mapEmbed}" referrerpolicy="no-referrer"></iframe>`;
       box.querySelector("iframe").focus();
     });
   };
@@ -656,14 +753,6 @@
     if (!h || h === "#" || h === "#/") return { id: "home" };
     const m = h.match(/^#\/([\w-]+)(?:\/([\w-]+))?\/?$/);
     return m ? { id: m[1], sub: m[2] } : null;
-  };
-
-  const pager = (idx) => {
-    if (idx < 0) return "";
-    const prev = VIEWS[idx - 1];
-    const next = VIEWS[idx + 1];
-    const link = (v, dir) => `<a class="${dir}" href="#/${v.id}" rel="${dir}"><small>${dir === "prev" ? "← Previous" : "Next →"}</small><strong>${esc(v.label)}</strong></a>`;
-    return `<nav class="pager" aria-label="Previous and next page">${prev ? link(prev, "prev") : ""}${next ? link(next, "next") : ""}</nav>`;
   };
 
   let current = null;
@@ -688,7 +777,7 @@
     }
     current = v.id;
 
-    view.innerHTML = v.render() + pager(idx);
+    view.innerHTML = v.render();
     view.classList.remove("is-entering"); void view.offsetWidth; view.classList.add("is-entering");
     document.title = `${v.id === "home" ? "" : v.title + " · "}${CONF.short} · Gijón 2027`;
     navItems.forEach((li) => { const a = li.firstElementChild; a.dataset.id === v.id ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"); });
