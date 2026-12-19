@@ -1,4 +1,4 @@
-/* ICMFM XXII · Gijón 2027 — single-page app with one "window" per section (no build step). */
+/* ICMFM XXII · Gijón 2027: single-page app with one "window" per section (no build step). */
 (() => {
   "use strict";
 
@@ -50,6 +50,25 @@
     "laboral-torre": { caption: "Universidad Laboral", alt: "The monumental sandstone complex of the Universidad Laboral with its central tower", artist: "David Álvarez López", license: "CC BY 2.0", licenseUrl: "https://creativecommons.org/licenses/by/2.0/", page: "https://commons.wikimedia.org/wiki/File:Universidad_Laboral._Gij%C3%B3n.jpg" },
     "laboral-fachada": { caption: "Main façade of the Universidad Laboral", alt: "Columned façade of the Universidad Laboral crowned by a sculpted coat of arms", artist: "Superchilum", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/", page: "https://commons.wikimedia.org/wiki/File:Universidad_Laboral_de_Gij%C3%B3n_07.jpg" },
     "laboral-vista": { caption: "The Universidad Laboral and the Asturian hills", alt: "Distant view of the Universidad Laboral and its tower against green hills", artist: "David Álvarez López", license: "CC BY 2.0", licenseUrl: "https://creativecommons.org/licenses/by/2.0/", page: "https://commons.wikimedia.org/wiki/File:Panoramica-universidad-laboral.jpg" },
+    /* Added December 2026: Gijón at sunset and Asturias. */
+    "san-lorenzo-anochecer": { caption: "San Lorenzo beach at dusk", alt: "Long exposure of the lit seafront of San Lorenzo beach at dusk, with waves washing over the rocks under a purple sky", artist: "David Álvarez López", license: "CC BY 2.0", licenseUrl: "https://creativecommons.org/licenses/by/2.0/", page: "https://commons.wikimedia.org/wiki/File:Gij%C3%B3n_-_Long_exposure_cloudy_sunset.jpg" },
+    "puerto-atardecer": { caption: "Sunset over the marina", alt: "Panorama of Gijón marina at sunset, with pink clouds and moored sailing boats reflected in still water", artist: "David Álvarez López", license: "CC BY 2.0", licenseUrl: "https://creativecommons.org/licenses/by/2.0/", page: "https://commons.wikimedia.org/wiki/File:Atardecer_en_el_puerto_deportivo._Gij%C3%B3n._-_Flickr_-_David_A.L..jpg" },
+    "panorama-atardecer": { caption: "Golden hour in the old harbour", alt: "The sun setting behind the masts of the boats in the old harbour of Gijón, reflected on the water", artist: "David Álvarez López", license: "CC BY 2.0", licenseUrl: "https://creativecommons.org/licenses/by/2.0/", page: "https://commons.wikimedia.org/wiki/File:Panorama_of_Gij%C3%B3n_at_sunset1.jpg" },
+    "puerto-dorado": { caption: "The marina in golden light", alt: "Sailing boats in Gijón marina under an orange sunset sky", artist: "David Álvarez López", license: "CC BY 2.0", licenseUrl: "https://creativecommons.org/licenses/by/2.0/", page: "https://commons.wikimedia.org/wiki/File:Panorama_of_Gij%C3%B3n_at_sunset3.jpg" },
+    "san-lorenzo-ocaso": { caption: "Sunset on the San Lorenzo promenade", alt: "The setting sun behind the seafront buildings of San Lorenzo, with waves on the sand and the promenade railing", artist: "David Álvarez López", license: "CC BY 2.0", licenseUrl: "https://creativecommons.org/licenses/by/2.0/", page: "https://commons.wikimedia.org/wiki/File:Playa_de_San_Lorenzo._Gij%C3%B3n.jpg" },
+    "san-pedro-olas": { caption: "Waves at San Lorenzo and the church of San Pedro", alt: "Waves breaking on San Lorenzo beach in front of the church of San Pedro and the houses of Cimadevilla in warm evening light", artist: "Hernán Piñera", license: "CC BY-SA 2.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/", page: "https://commons.wikimedia.org/wiki/File:Gij%C3%B3n_(8367694351).jpg" },
+    "santa-catalina-acantilado": { caption: "The cliffs of the Santa Catalina headland", alt: "Green-topped limestone cliffs of the Santa Catalina headland dropping into the clear turquoise sea", artist: "Falk2", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/", page: "https://commons.wikimedia.org/wiki/File:S00_092_Gijon,_Bater%C3%ADa_de_Santa_Catalina.jpg" },
+    "gijon-picos-nevados": { caption: "Gijón and the snow-capped Cantabrian Mountains", alt: "The rooftops of Gijón seen from Santa Catalina, with snow-covered mountains on the horizon", artist: "Montserrat Boix", license: "CC BY 4.0", licenseUrl: "https://creativecommons.org/licenses/by/4.0/", page: "https://commons.wikimedia.org/wiki/File:Gij%C3%B3n_desde_el_Cerro_de_Santa_Catalina.jpg" },
+    "elogio-cielo": { caption: "Elogio del Horizonte against the sky", alt: "Eduardo Chillida's monumental concrete sculpture Elogio del Horizonte framing the sea and the clouds", artist: "Ángel M. Felicísimo", license: "CC BY 2.0", licenseUrl: "https://creativecommons.org/licenses/by/2.0/", page: "https://commons.wikimedia.org/wiki/File:Eduardo_Chillida,_1990_(52704616329).jpg" },
+    "ast-lago-ercina": { caption: "Lake Ercina, Lakes of Covadonga", alt: "The glacial Lake Ercina surrounded by green pastures and limestone peaks in the Picos de Europa", artist: "Zarateman", license: "CC BY-SA 3.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/", page: "https://commons.wikimedia.org/wiki/File:Covadonga_-_Lago_Ercina_2.jpg" },
+    "ast-covadonga": { caption: "Basilica of Covadonga", alt: "The pink stone neo-Romanesque basilica of Covadonga among green, forested mountains", artist: "Zarateman", license: "CC0", licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/", page: "https://commons.wikimedia.org/wiki/File:Covadonga_-_Bas%C3%ADlica_de_Santa_Mar%C3%ADa_la_Real_02.jpg" },
+    "ast-picos-sotres": { caption: "Picos de Europa National Park", alt: "A footpath leading towards the mountain village of Sotres beneath the jagged peaks of the Picos de Europa", artist: "Mick Stephenson", license: "CC BY-SA 3.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/", page: "https://commons.wikimedia.org/wiki/File:SotresPanorama.jpg" },
+    "ast-cudillero": { caption: "Cudillero at nightfall", alt: "The colourful houses of the fishing village of Cudillero climbing the hillside around its small square, lit at nightfall", artist: "Marc Darkin", license: "CC BY-SA 3.0 ES", licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en", page: "https://commons.wikimedia.org/wiki/File:CUDILLERO_ANOCHECER.jpg" },
+    "ast-silencio": { caption: "Playa del Silencio", alt: "A secluded pebble cove enclosed by steep layered cliffs and turquoise water on the western coast of Asturias", artist: "C.lingg", license: "CC BY-SA 3.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/", page: "https://commons.wikimedia.org/wiki/File:Beach_playa_de_silencio.jpg" },
+    "ast-naranco": { caption: "Santa María del Naranco, Oviedo", alt: "The ninth-century Pre-Romanesque palace of Santa María del Naranco on a green lawn on the slopes above Oviedo", artist: "Paquitoalfaro73", license: "CC BY-SA 3.0 ES", licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en", page: "https://commons.wikimedia.org/wiki/File:Santa_Mar%C3%ADa_del_Naranco._Oviedo.jpg" },
+    "ast-cangas-puente": { caption: "The medieval bridge of Cangas de Onís", alt: "The tall stone arch of the bridge of Cangas de Onís over the river Sella, with the Victory Cross hanging beneath it", artist: "Javier Montes", license: "CC BY-SA 4.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/", page: "https://commons.wikimedia.org/wiki/File:Puente_Romano_de_Cangas_de_On%C3%ADs.tif" },
+    "ast-gulpiyuri": { caption: "Gulpiyuri, an inland beach", alt: "The tiny Gulpiyuri beach, a pool of sea water and sand surrounded by rocks and meadows, away from the shore", artist: "Fernando Vázquez", license: "CC BY 3.0", licenseUrl: "https://creativecommons.org/licenses/by/3.0/", page: "https://commons.wikimedia.org/wiki/File:Playa_de_Gulpiyuri_-_panoramio.jpg" },
+    "ast-catedral-oviedo": { caption: "Oviedo Cathedral", alt: "The Gothic façade and tower of San Salvador Cathedral in Oviedo under a deep blue sky", artist: "javier.losa", license: "CC BY-SA 2.0", licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/", page: "https://commons.wikimedia.org/wiki/File:Catedral_de_Oviedo_2010.JPG" },
   };
 
   const DATES = [
@@ -121,10 +140,22 @@
     },
     {
       slug: "puerto",
-      kicker: "Gastronomy & culture",
-      title: "Asturian Cider Culture & Cantabrian Cuisine",
-      text: "From traditional sidrerías celebrating Asturian cider culture (UNESCO Intangible Cultural Heritage) to fresh Cantabrian seafood, fabada and artisan cheeses, Gijón offers a memorable culinary setting for the welcome reception and conference dinner.",
+      kicker: "Food and drink",
+      title: "Cider and local food",
+      text: "Asturian cider culture is on UNESCO's list of Intangible Cultural Heritage, and Gijón has dozens of sidrerías where cider is poured from a height. Local dishes include fabada, fresh fish from the Cantabrian Sea and Asturian cheeses such as Cabrales.",
     },
+  ];
+
+  const ASTURIAS = [
+    { slug: "ast-lago-ercina", kicker: "Picos de Europa", title: "The Lakes of Covadonga", text: "Two glacial lakes, Enol and Ercina, sit at over 1,000 m in the heart of Spain's oldest national park, created in 1918. Easy paths lead to views of limestone peaks and grazing cattle." },
+    { slug: "ast-covadonga", kicker: "Heritage", title: "Covadonga", text: "The Holy Cave and the basilica of Covadonga mark the birthplace of the Kingdom of Asturias in the 8th century. It is the gateway to the lakes, about 1 h 15 min by car from Gijón." },
+    { slug: "ast-naranco", kicker: "UNESCO World Heritage", title: "Pre-Romanesque Oviedo", text: "Santa María del Naranco and San Miguel de Lillo, built in the 9th century, are among the finest early medieval buildings in Europe. Oviedo, with its cathedral and old town, is 30 minutes from Gijón." },
+    { slug: "ast-cudillero", kicker: "Fishing villages", title: "Cudillero and the coast", text: "Brightly painted houses tumble down to the harbour in Cudillero. Lastres, Luarca and Tazones keep the same seafaring character, with fresh fish served by the port." },
+    { slug: "ast-silencio", kicker: "Coast", title: "Wild beaches and cliffs", text: "Coves such as Playa del Silencio, cliffs, sea stacks and the blowholes of Llanes line more than 300 km of coast, much of it protected." },
+    { slug: "ast-picos-sotres", kicker: "Mountains", title: "Hiking in the Picos de Europa", text: "From gentle walks to the famous Cares gorge trail, the Picos de Europa offer some of the best mountain scenery in Spain, with villages such as Sotres and Bulnes." },
+    { slug: "ast-cangas-puente", kicker: "History", title: "Cangas de Onís", text: "The first capital of the Asturian kingdom, crossed by the high medieval bridge over the Sella river. In summer the river hosts canoe descents and the international Sella race." },
+    { slug: "ast-gulpiyuri", kicker: "Natural wonders", title: "Gulpiyuri inland beach", text: "A tiny beach in the middle of a meadow, about 100 m from the sea and fed through underground channels. It is a protected natural monument near Llanes." },
+    { slug: "ast-catedral-oviedo", kicker: "Cities", title: "Oviedo, the capital", text: "The Gothic cathedral of San Salvador keeps the Holy Chamber, part of the UNESCO site. Oviedo is also home to the University of Oviedo, which opened its doors in 1608." },
   ];
 
   const HOTELS = [
@@ -169,7 +200,6 @@
   const tRange = (a, b) => `${t(a, String(day(a).getDate()))}–${t(b)}`;
   const mailto = (subject) => `mailto:${CONF.email}?subject=${encodeURIComponent(subject)}`;
   const ext = (href, text, srText = "") => `<a href="${href}" target="_blank" rel="noopener">${text}<span class="visually-hidden">${srText} (opens in a new tab)</span></a>`;
-  const credit = (p, note = "") => `<a href="${p.page}" target="_blank" rel="noopener">${esc(p.credit)}${note}<span class="visually-hidden"> (opens in a new tab)</span></a>`;
   const notice = (html) => `<div class="notice" role="note">${icon("alert")}<div>${html}</div></div>`;
   const pageHead = (title, lead) => `<div class="page-head"><h1 class="page-title" tabindex="-1">${title}</h1>${lead ? `<p class="page-lead">${lead}</p>` : ""}</div>`;
   const cardHead = (ic, title, tag = "h2") => `<div class="card-head"><span class="ico">${icon(ic)}</span><${tag} class="h3">${title}</${tag}></div>`;
@@ -234,7 +264,7 @@
             return `<td class="${cls}" title="${esc(ev.label)}">${dd}<span class="visually-hidden">: ${esc(ev.label)}</span></td>`;
           }).join("")}</tr>`).join("")}</tbody>
         </table>
-        ${events.length ? `<ul class="cal-events">${events.map((d) => `<li class="ev-${d.kind}${d.past ? " is-past" : ""}"><span class="dot" aria-hidden="true"></span><span>${d.end ? `${t(d.iso, String(day(d.iso).getDate()))}–${t(d.end, short(d.end))}` : t(d.iso, short(d.iso))} · ${esc(d.label)}${d.next ? ' <span class="badge badge-next">Next</span>' : ""}${d.past ? ' <span class="badge badge-past">Closed</span>' : ""}</span></li>`).join("")}</ul>` : ""}
+        ${events.length ? `<ul class="cal-events">${events.map((d) => `<li class="ev-${d.kind}${d.past ? " is-past" : ""}"><span class="dot" aria-hidden="true"></span><span>${d.end ? `${t(d.iso, String(day(d.iso).getDate()))}–${t(d.end, short(d.end))}` : t(d.iso, short(d.iso))} · ${esc(d.label)}${d.next ? ' <span class="badge badge-next">Next</span>' : ""}${d.past ? ` <span class="badge badge-past">${d.kind === "deadline" ? "Closed" : "Done"}</span>` : ""}</span></li>`).join("")}</ul>` : ""}
       </div>`;
     };
     return `
@@ -251,7 +281,7 @@
         ${slugs.map((s, i) => { const p = SLIDES[s]; return `
         <figure class="car-slide${i === 0 ? " is-active" : ""}" role="group" aria-roledescription="slide" aria-label="${i + 1} of ${slugs.length}"${i ? " hidden" : ""}>
           <img src="assets/img/slides/${s}-1600.webp" srcset="assets/img/slides/${s}-800.webp 800w, assets/img/slides/${s}-1600.webp 1600w" sizes="(max-width: 1150px) 100vw, 1120px" width="1600" height="700" alt="${esc(p.alt)}" ${i === 0 && eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">
-          <figcaption><span class="car-cap">${esc(p.caption)}</span> <a class="car-credit" href="${p.page}" target="_blank" rel="noopener">Photo: ${esc(p.artist)}, ${esc(p.license)}<span class="visually-hidden"> (opens in a new tab)</span></a></figcaption>
+          <figcaption><span class="car-cap">${esc(p.caption)}</span></figcaption>
         </figure>`; }).join("")}
       </div>
       <div class="car-ui">
@@ -325,7 +355,7 @@
       return `
       <h1 class="visually-hidden" tabindex="-1">Welcome to ICMFM XXII</h1>
       <div class="hero">
-        ${carousel("car-home", "Photos of the coast of Gijón", ["cimadevilla-aerea", "san-pedro-playa", "costa-regatas", "santa-catalina-bahia", "muro-noche", "elogio", "atardecer-san-lorenzo"], true)}
+        ${carousel("car-home", "Photos of Gijón", ["san-lorenzo-anochecer", "cimadevilla-aerea", "puerto-atardecer", "gijon-picos-nevados", "san-pedro-olas", "santa-catalina-acantilado", "san-lorenzo-ocaso", "elogio-cielo", "panorama-atardecer"], true)}
         <div class="hero-bar">
           <div>
             <p class="cd-label" id="cdLabel">The colloquium opens in</p>
@@ -345,7 +375,7 @@
             <div class="prose">
               <p>Fatigue damage is one of the most important types of damage affecting structural materials in industrial service, and it can end in sudden, unexpected fracture. Since metal alloys remain the materials of choice for the most heavily loaded components and structures, every aspect of fatigue keeps the attention of scientists, engineers and designers.</p>
               <p>The <strong>${esc(CONF.name)}</strong> encourages the exchange of knowledge and experience between the communities working on basic and applied research on the fatigue of metals, from microscopic, analytical, simulation and application points of view.</p>
-              <p>Eleven years after ICMFM XVIII, the colloquium returns to Gijón, on the Cantabrian coast of northern Spain, from <strong>${tRange("2027-09-08", "2027-09-10")}</strong>, at the ${esc(CONF.venue)}, right on San Lorenzo beach.</p>
+              <p>Eleven years after ICMFM XVIII, the colloquium returns to Gijón, on the Cantabrian coast of northern Spain, on <strong>${tRange("2027-09-08", "2027-09-10")}</strong>, at the ${esc(CONF.venue)}, right on San Lorenzo beach.</p>
             </div>
           </section>
           <section aria-labelledby="h-topics">
@@ -378,6 +408,18 @@
         </aside>
       </div>
 
+      <section class="card asturias-teaser" aria-labelledby="h-ast-teaser">
+        <div class="teaser-photos" aria-hidden="true">
+          ${["ast-lago-ercina", "ast-cudillero", "ast-naranco"].map((s) => `<img src="assets/img/slides/${s}-800.webp" width="800" height="350" alt="" loading="lazy" decoding="async">`).join("")}
+        </div>
+        <div class="teaser-body">
+          <p class="role-label">Natural Paradise</p>
+          <h2 class="card-title" id="h-ast-teaser">Discover Asturias</h2>
+          <p>Mountains that drop to the sea, UNESCO World Heritage monuments, fishing villages and the cider culture: Gijón is the perfect base to explore Asturias before or after the colloquium.</p>
+          <a class="btn btn-primary" href="#/asturias">${icon("globe")}Discover Asturias</a>
+        </div>
+      </section>
+
       <section class="card" aria-labelledby="h-history">
         <h2 class="card-title" id="h-history">A colloquium with history</h2>
         <p class="prose">A founding colloquium on the mechanical fatigue of metals was held in Brno in 1968. It was followed by the numbered series: twelve colloquia held every two years from 1972 until 1994 (XII, Miskolc, Hungary). After a twelve-year break the series restarted in 2006 and opened to participants from every country interested in the fatigue of metallic materials. In 2027 it returns to Gijón, eleven years after ICMFM XVIII.</p>
@@ -403,7 +445,7 @@
           </div>
           <a class="btn btn-soft" href="${mailto(CONF.short + " – Institutional support & sponsorship")}">${icon("mail")}Institutional support &amp; sponsorship</a>
         </div>
-        <div class="partner-strip" aria-label="Organising institutions">
+        <div class="partner-strip" role="group" aria-label="Organising institutions">
           <div class="partner-chip"><strong>University of Oviedo</strong><span>Polytechnic School of Engineering of Gijón</span></div>
           <div class="partner-chip"><strong>Gijón · Asturias</strong><span>Host city · Hotel Abba Playa Gijón</span></div>
         </div>
@@ -423,7 +465,7 @@
         <div class="card">
           <h2 class="card-title">Scientific Committee</h2>
           ${notice("The International Scientific Committee will be announced soon.")}
-          <p>The committee brings together leading researchers on the fatigue of metals from Europe, the Americas and Asia, and is responsible for the peer review of abstracts and papers.</p>
+          <p>The committee will bring together researchers on the fatigue of metals from several countries and will be responsible for the peer review of abstracts and papers.</p>
         </div>
       </div>` },
 
@@ -502,7 +544,7 @@
       ${pageHead("Venue &amp; Gijón", "The colloquium takes place at the Hotel Abba Playa Gijón, on the seafront of San Lorenzo beach.")}
       ${tabs("venue", "Venue and Gijón sections", [
         { id: "gijon", label: "Gijón & the venue", html: `
-          ${carousel("car-venue", "Photos of the coast of Gijón", ["san-pedro-playa", "cimadevilla-aerea", "santa-catalina-bahia", "costa-regatas", "muro-noche", "atardecer-san-lorenzo", "elogio", "puerto", "laboral-torre"])}
+          ${carousel("car-venue", "Photos of Gijón", ["san-lorenzo-ocaso", "cimadevilla-aerea", "puerto-dorado", "santa-catalina-bahia", "san-pedro-olas", "atardecer-san-lorenzo", "muro-noche", "elogio", "laboral-torre"])}
           <div class="grid grid-2">
             <div class="card prose">
               <h2 class="card-title">Gijón, Asturias</h2>
@@ -550,7 +592,8 @@
             <h2 class="card-title" id="h-asturias">Stay a few more days in Asturias</h2>
             <p class="prose">If you are travelling with company or can stay longer, Gijón is a good base for the rest of Asturias: the <strong>Picos de Europa National Park</strong> and the sanctuary of <strong>Covadonga</strong> (about 1 h 15 min by car), the Pre-Romanesque churches of <strong>Oviedo</strong>, a UNESCO World Heritage Site (30 min), and fishing villages such as Cudillero and Lastres along the coast.</p>
             <div class="btn-row">
-              <a class="btn btn-primary" href="https://www.visitagijon.es/en/" target="_blank" rel="noopener">${icon("globe")}Visit Gijón (official tourism site)<span class="visually-hidden"> (opens in a new tab)</span></a>
+              <a class="btn btn-primary" href="#/asturias">${icon("pin")}Discover Asturias</a>
+              <a class="btn btn-soft" href="https://www.visitagijon.es/en/" target="_blank" rel="noopener">${icon("globe")}Visit Gijón (official tourism site)<span class="visually-hidden"> (opens in a new tab)</span></a>
               <a class="btn btn-soft" href="https://www.turismoasturias.es/en/home" target="_blank" rel="noopener">${icon("globe")}Asturias Tourism<span class="visually-hidden"> (opens in a new tab)</span></a>
               <a class="btn btn-soft" href="https://www.visitagijon.es/convention-bureau/" target="_blank" rel="noopener">${icon("pin")}Gijón Convention Bureau<span class="visually-hidden"> (opens in a new tab)</span></a>
             </div>
@@ -558,11 +601,65 @@
         { id: "travel", label: "How to reach Gijón", html: `
           <div class="grid grid-2">
             <div class="card">${cardHead("plane", "By plane")}<p><strong>Asturias Airport (OVD)</strong> is about 40 km from Gijón, with daily flights to Madrid and Barcelona and connections to other Spanish and European cities; check current routes at ${ext("https://www.aena.es/en/asturias.html", "aena.es")}. ALSA buses link the airport with Gijón bus station in about 45 minutes.</p><p>Alternative airports: Santander (≈ 190 km), Bilbao (≈ 300 km), A Coruña (≈ 290 km) and Santiago de Compostela (≈ 330 km), all connected to Gijón by bus.</p></div>
-            <div class="card">${cardHead("train", "By train")}<p>High-speed services connect Madrid with Gijón in about 4 h 30 min. Timetables and tickets at ${ext("https://www.renfe.com", "renfe.com")}.</p></div>
+            <div class="card">${cardHead("train", "By train")}<p>Since the opening of the Pajares high-speed bypass, trains connect Madrid with Gijón in about 4 hours. Timetables and tickets at ${ext("https://www.renfe.com", "renfe.com")}.</p></div>
             <div class="card">${cardHead("bus", "By bus")}<p>ALSA runs direct coaches to Gijón from Madrid, Bilbao, Santander, A Coruña, Santiago and many other cities: ${ext("https://www.alsa.com", "alsa.com")}.</p><p>Within Gijón, EMTUSA city buses stop on the seafront next to the venue: ${ext("https://www.emtusagijon.es", "emtusagijon.es")}.</p></div>
             <div class="card">${cardHead("ship", "By ferry")}<p>From the UK, ferries sail from Portsmouth and Plymouth to Santander, about two hours by road from Gijón.</p></div>
           </div>` },
       ])}` },
+
+    { id: "asturias", label: "Discover Asturias", title: "Discover Asturias", render: () => `
+      <h1 class="visually-hidden" tabindex="-1">Discover Asturias</h1>
+      <div class="hero hero-asturias">
+        ${carousel("car-asturias", "Photos of Asturias", ["ast-lago-ercina", "ast-silencio", "ast-cudillero", "ast-picos-sotres", "ast-covadonga", "ast-naranco", "ast-gulpiyuri"], true)}
+        <div class="hero-bar">
+          <div>
+            <p class="hero-kicker">Asturias, Natural Paradise</p>
+            <p class="hero-title">Mountains, sea and a thousand years of history</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card asturias-intro">
+        <div class="prose">
+          <p class="lead">Asturias, on the green north coast of Spain, packs high mountains, wild beaches, Pre-Romanesque monuments and a lively food culture into a small region. Almost everything is within an hour or so of Gijón.</p>
+        </div>
+        <dl class="ast-facts">
+          <div><dt>Spain's first national park</dt><dd>Picos de Europa, 1918</dd></div>
+          <div><dt>UNESCO World Heritage</dt><dd>Pre-Romanesque monuments of Oviedo and the Kingdom of Asturias</dd></div>
+          <div><dt>Intangible Cultural Heritage</dt><dd>Asturian cider culture (UNESCO, 2024)</dd></div>
+          <div><dt>Protected land</dt><dd>About a third of the region</dd></div>
+        </dl>
+      </div>
+
+      <section class="section" aria-labelledby="h-ast-places">
+        <h2 class="section-title" id="h-ast-places">Places to discover</h2>
+        <div class="grid grid-3 city-grid ast-grid">
+          ${ASTURIAS.map((item) => {
+            const s = SLIDES[item.slug];
+            return `
+          <article class="card city-card">
+            <figure class="city-photo">
+              <img src="assets/img/slides/${item.slug}-800.webp" srcset="assets/img/slides/${item.slug}-800.webp 800w, assets/img/slides/${item.slug}-1600.webp 1600w" sizes="(max-width: 860px) 100vw, 360px" width="800" height="350" alt="${esc(s.alt)}" loading="lazy" decoding="async">
+            </figure>
+            <div class="city-body">
+              <p class="role-label">${esc(item.kicker)}</p>
+              <h3 class="card-title">${esc(item.title)}</h3>
+              <p>${esc(item.text)}</p>
+            </div>
+          </article>`;
+          }).join("")}
+        </div>
+      </section>
+
+      <section class="card section" aria-labelledby="h-ast-plan">
+        <h2 class="card-title" id="h-ast-plan">Plan a longer stay</h2>
+        <p class="prose">September is a good month to visit: the weather is still mild, the summer crowds are gone and the mountain trails are open. Accompanying persons can enjoy the region during the colloquium, and the secretariat can suggest day trips from Gijón.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://www.turismoasturias.es/en/home" target="_blank" rel="noopener">${icon("globe")}Asturias Tourism (official site)<span class="visually-hidden"> (opens in a new tab)</span></a>
+          <a class="btn btn-soft" href="https://www.visitagijon.es/en/" target="_blank" rel="noopener">${icon("globe")}Visit Gijón<span class="visually-hidden"> (opens in a new tab)</span></a>
+          <a class="btn btn-soft" href="#/venue/travel">${icon("plane")}How to reach Gijón</a>
+        </div>
+      </section>` },
 
     { id: "accommodation", label: "Accommodation", title: "Accommodation", render: () => `
       ${pageHead("Accommodation", "September is still high season on the coast, so we recommend booking early. Any preferential rates agreed with hotels will be announced here.")}
@@ -589,15 +686,15 @@
             <li><a href="${mailto("Abstract ICMFM XXII")}">Send an abstract</a></li>
             <li><a href="${mailto(CONF.short + " – Special session proposal")}">Propose a special session</a></li>
             <li><a href="${mailto(CONF.short + " – Sponsorship")}">Sponsorship and exhibition</a></li>
-            <li><a href="#/legal">Legal notice and privacy</a></li>
+            <li><a href="#/legal">Legal notice, privacy and image credits</a></li>
           </ul>
         </div>
       </div>` },
   ];
 
   const EXTRA = {
-    legal: { id: "legal", label: "Legal notice & privacy", title: "Legal notice and privacy", render: () => `
-      ${pageHead("Legal notice and privacy")}
+    legal: { id: "legal", label: "Legal notice & image credits", title: "Legal notice, privacy and image credits", render: () => `
+      ${pageHead("Legal notice, privacy &amp; image credits")}
       <div class="card prose">
         <h2 class="h3">Website owner</h2>
         <p>In accordance with Spanish Law 34/2002 (LSSI-CE), this website is published on behalf of the organising committee of ${esc(CONF.short)} by the University of Oviedo (Universidad de Oviedo), tax ID (CIF) ${esc(CONF.cif)}, Calle San Francisco 3, 33003 Oviedo, Spain. Contact: <a href="mailto:${CONF.email}">${esc(CONF.email)}</a>.</p>
@@ -616,7 +713,7 @@
         <h2 class="h3">Image credits</h2>
         <ul>
           <li>Header background, Cimadevilla and the Santa Catalina headland: ${ext(SLIDES["cimadevilla-aerea"].page, "Torres05", " (photo page)")}, cropped and toned. ${ext(SLIDES["cimadevilla-aerea"].licenseUrl, "Licence CC BY-SA 4.0")}</li>
-          ${Object.values(SLIDES).map((p) => `<li>${esc(p.caption)}: ${ext(p.page, `${esc(p.artist)}`, " (photo page)")}, cropped. ${ext(p.licenseUrl, `Licence ${esc(p.license)}`)}</li>`).join("")}
+          ${Object.entries(SLIDES).filter(([k]) => USED.has(k)).map(([, p]) => `<li>${esc(p.caption)}: ${ext(p.page, `${esc(p.artist)}`, " (photo page)")}, cropped. ${ext(p.licenseUrl, `Licence ${esc(p.license)}`)}</li>`).join("")}
           <li>Social preview image (og-card.jpg): derived from “Cimadevilla” by FDV, CC BY-SA 3.0; the derivative is likewise offered under ${ext(PHOTOS.cimadevilla.license, "CC BY-SA 3.0")}.</li>
           <li>Map data © OpenStreetMap contributors, ${ext("https://opendatacommons.org/licenses/odbl/", "ODbL")}.</li>
         </ul>
@@ -625,6 +722,10 @@
       ${pageHead("Page not found", "The address you followed does not match any page of the colloquium website.")}
       <div class="btn-row"><a class="btn btn-primary" href="#/home">${icon("home")}Go to the welcome page</a><a class="btn btn-soft" href="#/contact">${icon("mail")}Contact the secretariat</a></div>` },
   };
+
+  /* Photos actually shown somewhere on the site (for the credits list). */
+  const USED = new Set(["cimadevilla-aerea", ...GIJON_HIGHLIGHTS.map((x) => x.slug), ...ASTURIAS.map((x) => x.slug)]);
+  VIEWS.forEach((v) => { if (v.id === "home" || v.id === "venue" || v.id === "asturias") { const html = v.render(); for (const m of html.matchAll(/slides\/([\w-]+)-1600\.webp/g)) USED.add(m[1]); } });
 
   /* ---------------- DOM refs ---------------- */
   const $ = (s, r = document) => r.querySelector(s);
@@ -691,7 +792,7 @@
       const d = Math.floor(s / 86400); s %= 86400;
       const h = Math.floor(s / 3600); s %= 3600;
       const m = Math.floor(s / 60);
-      el.innerHTML = [[d, "days"], [h, "hours"], [m, "minutes"]].map(([n, l]) => `<div><b>${n}</b><small>${l}</small></div>`).join("");
+      el.innerHTML = [[d, "day"], [h, "hour"], [m, "minute"]].map(([n, l]) => `<div><b>${n}</b><small>${l}${n === 1 ? "" : "s"}</small></div>`).join("");
     };
     tick();
     countdownTimer = setInterval(tick, 30000);
