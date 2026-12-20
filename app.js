@@ -279,10 +279,10 @@
     <section class="carousel" id="${id}" aria-roledescription="carousel" aria-label="${esc(label)}">
       <div class="car-track" aria-live="off">
         ${slugs.map((s, i) => { const p = SLIDES[s]; return `
-        <figure class="car-slide${i === 0 ? " is-active" : ""}" role="group" aria-roledescription="slide" aria-label="${i + 1} of ${slugs.length}"${i ? " hidden" : ""}>
+        <div class="car-slide${i === 0 ? " is-active" : ""}" role="group" aria-roledescription="slide" aria-label="${i + 1} of ${slugs.length}"${i ? " hidden" : ""}>
           <img src="assets/img/slides/${s}-1600.webp" srcset="assets/img/slides/${s}-800.webp 800w, assets/img/slides/${s}-1600.webp 1600w" sizes="(max-width: 1150px) 100vw, 1120px" width="1600" height="700" alt="${esc(p.alt)}" ${i === 0 && eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">
-          <figcaption><span class="car-cap">${esc(p.caption)}</span></figcaption>
-        </figure>`; }).join("")}
+          <div class="car-caption"><span class="car-cap">${esc(p.caption)}</span></div>
+        </div>`; }).join("")}
       </div>
       <div class="car-ui">
         <button class="car-play" type="button" aria-label="Pause the slide show">${icon("pause")}</button>
@@ -583,7 +583,6 @@
               <a class="btn btn-primary" href="#/asturias">${icon("pin")}Discover Asturias</a>
               <a class="btn btn-soft" href="https://www.visitagijon.es/en/" target="_blank" rel="noopener">${icon("globe")}Visit Gijón (official tourism site)<span class="visually-hidden"> (opens in a new tab)</span></a>
               <a class="btn btn-soft" href="https://www.turismoasturias.es/en/home" target="_blank" rel="noopener">${icon("globe")}Asturias Tourism<span class="visually-hidden"> (opens in a new tab)</span></a>
-              <a class="btn btn-soft" href="https://www.visitagijon.es/convention-bureau/" target="_blank" rel="noopener">${icon("pin")}Gijón Convention Bureau<span class="visually-hidden"> (opens in a new tab)</span></a>
             </div>
           </section>` },
         { id: "travel", label: "How to reach Gijón", html: `
